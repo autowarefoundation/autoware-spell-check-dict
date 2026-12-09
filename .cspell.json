@@ -693,6 +693,7 @@
     "getmtime",
     "getopt",
     "getopts",
+    "getpid",
     "getroot",
     "getsize",
     "GFILE",
