@@ -283,7 +283,6 @@
     "VSCode"
   ],
   "words": [
-    "getpid",
     "aabb",
     "aarch",
     "abspath",
@@ -694,6 +693,7 @@
     "getmtime",
     "getopt",
     "getopts",
+    "getpid",
     "getroot",
     "getsize",
     "GFILE",
